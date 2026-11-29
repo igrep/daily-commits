@@ -12,12 +12,13 @@
         - [ ] 辞書による絞り込み機能（ものによっては金額がマッチしないものでもマッチさせる、年1回の支払いや外貨での支払いをそれに）
             - 2026/11/24: 辞書の入力方法を少し考えるに、折角だしCustardのソースコードをそのまま`transpile`して使う、で良さそうな気がしてきた。どうせ使えそうな関数は`node_modules`に入ってるんだから。
             - 2026/11/28: 仕様を考えながら辞書を試しに作ってた
+            - 2026/11/29: 一部実装着手
         - [ ] 1年間遡って家計簿を読む
     - [ ] Tampermonkeyのスクリプトの改修
     - [ ] Wasm GCの勉強・実装計画
         - [ ] wabgen-gen (Wasm binary generator library generator)
 - 読書など:
     - [Build an AI Agent (From Scratch)](https://www.manning.com/books/build-an-ai-agent-from-scratch)
-        - 2026/10/27 - 2026/11/28
+        - 2026/10/27 - 2026/11/29
 
 [先週の記録はこちら](https://github.com/igrep/daily-commits/blob/aebdfcb62f7a2974ab665db3ba19387a3d853668/yesterday.md)
