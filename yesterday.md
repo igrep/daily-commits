@@ -3,12 +3,13 @@
 - custard:
     - [ ] クレジットカードの明細マッチングアプリの改修
         - [ ] 辞書による絞り込み機能（ものによっては金額がマッチしないものでもマッチさせる、年1回の支払いや外貨での支払いをそれに）
+            - 2026/12/07: 辞書を評価する機能の実装。`Context`を作る処理ができたはず。`evaluateIn`と併せて`custard-lang/test`にもテスト追加しておこう
         - [ ] 1年間遡って家計簿を読む
     - [ ] Tampermonkeyのスクリプトの改修
     - [ ] Wasm GCの勉強・実装計画
         - [ ] wabgen-gen (Wasm binary generator library generator)
 - 読書など:
     - [Build an AI Agent (From Scratch)](https://www.manning.com/books/build-an-ai-agent-from-scratch)
-        - 2026/10/27 - 2026/12/06
+        - 2026/10/27 - 2026/12/07
 
 [先週の記録はこちら](https://github.com/igrep/daily-commits/blob/8f29d81c0acaee1d9ea557e726a3ecf6c957495e/yesterday.md)
