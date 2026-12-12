@@ -8,12 +8,13 @@
             - 2026/12/09: `evaluateFile`のテスト実装中
             - 2026/12/10: `evaluateFile`のテストがほぼ出来た
             - 2026/12/11: `evaluateFile`のテストを少し変えたところ、`testFormAsModule`の仕様を少し変えないとうまく行かない箇所があることに気付いた。
+            - 2026/12/12: `evaluateFile`のテストが今度こそほぼ出来た
         - [ ] 1年間遡って家計簿を読む
     - [ ] Tampermonkeyのスクリプトの改修
     - [ ] Wasm GCの勉強・実装計画
         - [ ] wabgen-gen (Wasm binary generator library generator)
 - 読書など:
     - [Build an AI Agent (From Scratch)](https://www.manning.com/books/build-an-ai-agent-from-scratch)
-        - 2026/10/27 - 2026/12/11
+        - 2026/10/27 - 2026/12/12
 
 [先週の記録はこちら](https://github.com/igrep/daily-commits/blob/8f29d81c0acaee1d9ea557e726a3ecf6c957495e/yesterday.md)
