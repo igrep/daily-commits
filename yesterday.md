@@ -3,6 +3,7 @@
 - custard:
     - [ ] クレジットカードの明細マッチングアプリの改修
         - [ ] 辞書による絞り込み機能（ものによっては金額がマッチしないものでもマッチさせる、年1回の支払いや外貨での支払いをそれに）
+            - 2026/12/21: カスタムマッチャーの実装。多分間違ってる
         - [ ] 1年間遡って家計簿を読む
     - [ ] `ProvidedSymbols.modulePaths`をオブジェクト型に変更する
     - [ ] Tampermonkeyのスクリプトの改修
@@ -10,6 +11,6 @@
         - [ ] wabgen-gen (Wasm binary generator library generator)
 - 読書など:
     - [Build an AI Agent (From Scratch)](https://www.manning.com/books/build-an-ai-agent-from-scratch)
-        - 2026/10/27 - 2026/12/20
+        - 2026/10/27 - 2026/12/21
 
 [先週の記録はこちら](https://github.com/igrep/daily-commits/blob/4a55e782afbdaf75d11f09b8191c0b182195a813/yesterday.md)
