@@ -7,11 +7,12 @@
     - [ ] `ProvidedSymbolsConfig.modulePaths`をオブジェクト型に変更する
         - 2026/12/28: 先にこっちを一部やってしまうか。`__prop__`をいじられる問題をどうしよう
             - 根本的には、やっぱJavaScriptでやるのを諦めろって話だなぁ。あるいは分離した環境を作るか。いずれにしても一旦気にしないことにしよう
+        - 2026/12/29: 実装引き続き
     - [ ] Tampermonkeyのスクリプトの改修
     - [ ] Wasm GCの勉強・実装計画
         - [ ] wabgen-gen (Wasm binary generator library generator)
 - 読書など:
     - [Build an AI Agent (From Scratch)](https://www.manning.com/books/build-an-ai-agent-from-scratch)
-        - 2026/10/27 - 2026/12/28
+        - 2026/10/27 - 2026/12/29
 
 [先週の記録はこちら](https://github.com/igrep/daily-commits/blob/9560b461249e17205007404a1632050c01e2255e/yesterday.md)
